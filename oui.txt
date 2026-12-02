@@ -145778,6 +145778,12 @@ A4FCE7     (base 16)		Huawei Device Co., Ltd.
 				Irvine  CA  92618
 				US
 
+04-C2-20   (hex)		Chengdu Ashining Technology Co.,Ltd.
+04C220     (base 16)		Chengdu Ashining Technology Co.,Ltd.
+				Room 208, 2nd Floor, Bulding 1, No. 898 Baicao Road, High-Tech Zone, Chengdu
+				Chengdu  Sichuan  610097
+				CN
+
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
@@ -194729,18 +194735,6 @@ F0B8F7     (base 16)		Cisco Systems, Inc
 				San Francisco  CA  94107
 				US
 
-E4-DB-52   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-E4DB52     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
-0C-45-C6   (hex)		IEEE Registration Authority
-0C45C6     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 E8-FB-99   (hex)		Espressif Inc.
 E8FB99     (base 16)		Espressif Inc.
 				Vistra Corporate Services Centre, Wickhams Cay II
@@ -194793,6 +194787,24 @@ A47AEB     (base 16)		Huawei Device Co., Ltd.
 540E30     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
+				CN
+
+0C-45-C6   (hex)		IEEE Registration Authority
+0C45C6     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+28-C5-0A   (hex)		u-blox AG
+28C50A     (base 16)		u-blox AG
+				Zuercherstrasse, 68
+				Thalwil  Switzerland  CH-8800
+				CH
+
+E4-DB-52   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+E4DB52     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
 				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
