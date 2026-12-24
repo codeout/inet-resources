@@ -12932,6 +12932,7 @@
 14187	AS14187 - SENCINET LATAM COLOMBIA S.A., CO
 14188	ASHLANDFIBERNETWORK - Ashland Fiber Network, US
 14189	WITT-KIEFFER - Witt-Kieffer, US
+14190	BBC-19-14190 - Best Buy Co., Inc., US
 14191	HT-WATERBURY-INC-01 - H&T Waterbury, INC, US
 14192	CARTHA-ASN - Carthage College, US
 14194	OMH-INET-BLCK - Prisma Health, US
@@ -18548,7 +18549,7 @@
 20382	OANET - OA.NET, US
 20383	EXCHANGEBANK-AS - Exchange Bank, US
 20384	NWLRBD - NewellRubbermaid Inc., US
-20385	ACCESSLINE-COM-1000 - AccessLine Communications Corp., US
+20385	ACCESSLINE-COM-1000 - Intermedia.net, Inc., US
 20386	MOVE-VAN - Move Sales, Inc., US
 20387	SHAKECLOUD - Shake Cloud Inc, US
 20388	ETI-FLL1 - Ewart Technologies, Inc., US
@@ -28502,7 +28503,7 @@
 32219	SHS-AS-1 - Sparrow Health System, US
 32220	ASN-BELD - Braintree Electric Light Dept., US
 32221	BARONSERVICES - Baron Services, US
-32222	ACCESSLINE-COM-2000 - AccessLine Communications Corp., US
+32222	ACCESSLINE-COM-2000 - Intermedia.net, Inc., US
 32223	EVBNET - Eventbrite Inc., US
 32224	EMPIRE - Empire Southwest, US
 32225	MCGRAW-BCM - BCM One, Inc., US
@@ -36015,7 +36016,7 @@
 41078	ANTAGUS-AS - Vautron Rechenzentrum AG, DE
 41079	CF-GDA - Cyber_Folks S.A., PL
 41081	WN-AS - Gorbunov Alexander Anatolyevich, UA
-41082	URALTRANSCOM-AS - Company Uraltranskom Ltd., RU
+41082	URALTRANSCOM-AS - Company Uraltranskom Ltd., GB
 41084	SMILA - DIAVA ISP LLC, UA
 41085	E-PORT-AS - QIWI JSC, RU
 41086	N-ERGIE-IT-NBG-AS - N-ERGIE Aktiengesellschaft, DE
@@ -40691,7 +40692,7 @@
 46654	OC-INTERNET - O'Charleys Inc., US
 46655	ALIGN-NYC - ALIGN Inc., US
 46656	MEETME-1 - MeetMe, Inc., US
-46657	KPS-HORIZON-NET-2 - KNIGHT POINT SYSTEMS, LLC, US
+46657	KPS-HORIZON-NET-2 - Peraton Services & Solutions Inc., US
 46658	TRANSMON119 - Transmontaigne Product Services, Inc., US
 46659	PRIMET-INET-COLO-AS - Prime Therapeutics LLC, US
 46660	WINSONIC - WinSonic Digital Cable Systems Network, Ltd., US
@@ -41006,7 +41007,7 @@
 46991	SWEDISH-MEDICAL-CENTER-SHS - SWEDISH MEDICAL CENTER, US
 46992	COREWEAVE-CUSTOMER - CoreWeave, Inc, US
 46993	SABA-CAPITAL-MANAGEMENT - Saba Capital Management, L.P., US
-46994	TELAX09 - Telax Hosted Call Centre, US
+46994	TELAX09 - Intermedia.net, Inc., US
 46995	JUMP-WIRELESS - Jump Wireless LLC, US
 46996	NYCHHC - New York City Health & Hospitals Corporation, US
 46997	NATOLAB - Black Mesa Corporation, US
@@ -46252,6 +46253,7 @@
 52974	AS52974 - Henet Telecomunicacoes Ltda, BR
 52976	AS52976 - Datacast Teleinformatica Ltda, BR
 52977	AS52977 - Sul Online Telecom Ltda - EPP, BR
+52978	AS52978 - RG3.Net Comercio e Servicos Ltda., BR
 52979	AS52979 - IACU NET, BR
 52981	AS52981 - Conecta Tecnologia LTDA, BR
 52982	AS52982 - GGT PROVEDOR INTERNET LTDA, BR
@@ -46689,6 +46691,7 @@
 53502	HFT-CALABASAS - Central Purchasing, LLC, US
 53503	NEARFIELDNETWORKS - Global Internet eXchange, US
 53504	PULSENET-OPTIBAND - PulseNET, US
+53505	DRCFA - Huntington Place, US
 53506	TASTYWORKS-01 - tastyworks, Inc., US
 53507	MILLRY-TELCO - Millry Telephone Co Inc., US
 53508	CABLELYNX - Cablelynx, US
@@ -47863,7 +47866,7 @@
 54732	DOW-NETWORKS - Dow Networks, US
 54733	GETDATACOM - Datacom LLC, US
 54734	PARK-UNIVERSITY - Park University, US
-54735	TTGSI - Peraton Labs Inc., US
+54735	TTGSI - Peraton Services & Solutions Inc., US
 54736	SUREID-INC - Fortior Solutions, US
 54737	LINDTUS - Lindt & Sprungli (USA), Inc., US
 54738	IMAXCO - Imax Corporation, CA
@@ -48082,7 +48085,7 @@
 54962	MITCHELL-INTERNATIONAL - Mitchell International, Inc., US
 54963	LUMENET - Lume Technologies Inc., US
 54964	PBC-CORPASN - Premier Business Centers, US
-54965	NYU-POLY - Polytechnic Institute of NYU, US
+54965	NYU-POLY - New York University, US
 54966	HALBERT-HARGROVE - Halbert Hargrove Global Advisors, LLC, US
 54967	ACORDA-ARDSLEY - Acorda Therapeutics, Inc., US
 54968	VOM-NOC - Data Pro of Sonoma and Vom.com, US
@@ -50241,7 +50244,7 @@
 57456	INTEK-MYTISCHI-AS - Intek-Mytischi LLC, RU
 57457	asan-as - Asan Pardakht Persian Co. LTD, IR
 57458	GAMA - Global Arabian For Modern Applications LTD., SA
-57460	ASLINKNET - PE Scherban Evgeniy Aleksandrovich, UA
+57460	ASLINKNET - PE Scherban Evgeniy Aleksandrovich, RU
 57461	ErtebatatDoorbord - Poshtkar Rayaneh Kharg Company PJS, IR
 57463	NetIX - NetIX Communications JSC, BG
 57464	ADI-COM-SOFT-AS - ADI COM SOFT SRL, RO
@@ -80317,6 +80320,12 @@
 155215	IDNIC-CTELNET-ID - PT Cipta Telekomunikasi Mandiri, ID
 155216	IDNIC-OASE-ID - PT Oase Network Global, ID
 155217	MINDSBLOWHOST-AS-AP - Mindsblow Host, BD
+155218	DSC-AS-AP - Dracarys Systems Corporation, PH
+155219	ALIF1-AS-AP - ALIF TECHNOLOGIES, BD
+155220	CL-AS-AP - CLOUD99 (SMC-PRIVATE) LIMITED, PK
+155221	INDUSBROADBAND-AS-AP - Indus Broadband, PK
+155222	VPSWIRE-AS-AP - VPSWire, BD
+155223	ISMARTSERVICE-AS-AP - I.Smart Service And Trading Private Limited, NP
 196608	INTERNIC2 - INTERNET AG Global Network, DE
 196609	PCS - PCS Professional Communication Systems GmbH, DE
 196610	DECIX-Academy - DE-CIX Management GmbH, DE
@@ -86827,7 +86836,6 @@
 203633	ELDI81-AS - EL-DI 81 Ltd., BG
 203634	ASBASKENT - Baskent Elektrik Dagitim A.S., TR
 203635	Exandas - Agiopoulos Agioploudis, GR
-203636	NUKILABS - Robin Jung, DE
 203637	BSLBANK - BSL BANK SAL, LB
 203638	NEDC - Noavaran Ertebatat Douran Company (PJS), IR
 203639	TEKNOLOGY - Teknology SA, CH
@@ -87977,7 +87985,6 @@
 204816	VANI - VANI SHPK, AL
 204817	AS1-NETCAN - Netcan Technologies, S.L., ES
 204818	HOSTEUR-NET-CORE - Hosteur SAS, FR
-204819	AS204819 - WPM Software Ltd, GB
 204820	MACHTA-AS - Machta LLC, RU
 204821	Sinofibre - Sinofibre Limited, GB
 204822	ATH-AS - Alvist LLC, RU
@@ -89727,7 +89734,6 @@
 206671	NotMike - Michael Jones, GB
 206672	Logispin-AS - Logifuture Austria GmbH, AT
 206673	Sberbank-Telecom - Sberbank-Telecom LLC, RU
-206674	TELECENTRUM-AS - Elzbieta Joanna Nakiewicz trading as Telecentrum, PL
 206675	PumpCloud - PAN-LIAN TECHNOLOGY CO., LIMITED, HK
 206676	NDIX-TRANSIT - Nederlands-Duitse Internet Exchange B.V., NL
 206677	Videohouse - EMG Belgium NV, BE
@@ -98605,6 +98611,26 @@
 216473	net-host - Bashinskii Vadim Ruslanovich, KZ
 216474	AS-SERVERMANAGEMENTPANEL - Moritz Mantel trading as Nerdscave, DE
 216475	nktelecom - NKtelecom INC, US
+217720	IDDQD-AS - IDDQD-AS, KZ
+217721	IDDQD-AS - IDDQD-AS, NL
+217722	IDDQD-AS - IDDQD-AS, DE
+217723	IDDQD-AS - IDDQD-AS, SE
+217724	IDDQD-AS - IDDQD-AS, GB
+217725	IDDQD-AS - IDDQD-AS, AT
+217726	IDDQD-AS - IDDQD-AS, UA
+217727	IDDQD-AS - IDDQD-AS, RU
+217728	IDDQD-AS - IDDQD-AS, CN
+217729	IDDQD-AS - IDDQD-AS, GB
+217730	IDDQD-AS - IDDQD-AS, AU
+217731	IDDQD-AS - IDDQD-AS, IT
+217732	IDDQD-AS - IDDQD-AS, GB
+217733	IDDQD-AS - IDDQD-AS, AT
+217734	IDDQD-AS - IDDQD-AS, GB
+217735	IDDQD-AS - IDDQD-AS, SE
+217736	IDDQD-AS - IDDQD-AS, DK
+217737	IDDQD-AS - IDDQD-AS, TR
+217738	IDDQD-AS - IDDQD-AS, CA
+217739	IDDQD-AS - IDDQD-AS, CN
 217740	JEMARS-AS - JEMARS BILISIM VE TEKNOLOJI COZUMLERI TICARET LIMITED SIRKETI, TR
 217741	ZYNTRIVA-CLOUD-LIMITED - ZYNTRIVA CLOUD LIMITED, GB
 217742	bcnnet-core - BCN NET TELEKOMINIKASYON HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI, TR
@@ -102646,6 +102672,7 @@
 264946	AS264946 - PLANETA TURBO WI FI COMUNICACOES LTDA, BR
 264947	AS264947 - LUIZ LIMA E CIA LTDA - ME, BR
 264948	AS264948 - KONECTIVA TELECOMUNICACOES LTDA, BR
+264949	AS264949 - REAL LINK PROVEDOR DE INTERNET EIRELI, BR
 264952	AS264952 - GSG TELECOM SERVICOS LTDA - ME, BR
 264953	AS264953 - INTEGRATO TELECOMUNICACOES LTDA - ME, BR
 264954	AS264954 - Virtual Connect, BR
@@ -113506,7 +113533,7 @@
 329427	Electricity Supply Corporation of Malawi Ltd - Electricity Supply Corporation of Malawi Ltd, MW
 329428	Agence des Technologies de lnformation et de la Communication (AGETIC) - Agence des Technologies de lnformation et de la Communication (AGETIC), ML
 329429	Data Sciences Corporation Pty Ltd - Data Sciences Corporation Pty Ltd, ZA
-329430	GVA RDC - GVA RDC, CD
+329430	CANAL PLUS TELECOM RDC - CANAL PLUS TELECOM RDC, CD
 329431	Redsea Sahara Travel - Redsea Sahara Travel, EG
 329432	PORT AUTONOME DE KRIBI - PORT AUTONOME DE KRIBI, CM
 329433	Develop Net (PTY) LTD - Develop Net (PTY) LTD, ZA
@@ -113941,6 +113968,7 @@
 329865	MPS Technologies Limited - MPS Technologies Limited, NG
 329866	PARATUS TELECOMMUNICATIONS (PTY) LTD - PARATUS TELECOMMUNICATIONS (PTY) LTD, ZA
 329867	Jacaranda Networks Limited - Jacaranda Networks Limited, KE
+329868	LightFibre Infrastructure (PTY) Ltd - LightFibre Infrastructure (PTY) Ltd, ZA
 393216	UCC-EDU-AS - UCNJ Union College of Union County, NJ, US
 393217	ASN4-TELUS - TELUS Communications Inc., CA
 393218	ORACLE-OC39 - Oracle Corporation, US
@@ -115033,7 +115061,7 @@
 394343	TWS-ASN - Total Warranty Services, Inc., US
 394344	NETACTUATE - NetActuate, Inc, US
 394345	WSU-SEA-AS - Washington State University, US
-394346	KPS-HORIZON-NET-1 - KNIGHT POINT SYSTEMS, LLC, US
+394346	KPS-HORIZON-NET-1 - Peraton Services & Solutions Inc., US
 394347	SG-ASN - Supreme Group LP, CA
 394348	ARA-MOLINE - American Rental Association, US
 394349	VINYLINTERACTIVE - Vinyl Interactive, LLC, US
@@ -116186,7 +116214,7 @@
 395551	CARHA-ASN - CARHARTT Inc., US
 395552	HC-ASN - The HC Companies, Inc., US
 395553	CCI - Crain Communications Inc., US
-395554	BOLD-PROJECT-OPEN - Boldyn Networks Higher Ed LLC, US
+395554	BOLD-UTSA-1 - Boldyn Networks Higher Ed LLC, US
 395555	ELEVATE - ELEVATE, US
 395556	TRI-CORP - Trident Seafoods Corporation, US
 395558	GSCOMPUTING - Garden State Computing LLC, US
@@ -116683,7 +116711,6 @@
 396085	SUPERIOR-LIVESTOCK-AUCTION - Superior Livestock Auction, LLC, US
 396086	HAMPSHIRE-CAMPUS - Hampshire College, US
 396087	SMCM - St. Mary's College of Maryland, US
-396088	SOMNET-AS-01 - SOMCO LLC, US
 396089	NEXCUS - NEXCUS TECHNOLOGIES LLC, US
 396090	SEMINOLECOUNTY - Seminole County Government, US
 396091	UKRC-P1 - The Northern Trust Company, US
@@ -116831,6 +116858,7 @@
 396239	CMW-WIRELESS-1 - CMW Wireless LLC, US
 396241	CSS-ARIN-1 - Unison Software, Inc, US
 396242	ECOM - Tiffany and Company, US
+396243	CONV-8 - CS Communications, US
 396244	SINGLEWIRESOFTWARENET1 - Singlewire Software, LLC, US
 396245	KIRBYCORP - KIRBY CORPORATION, US
 396246	WF-MAIN-ASN - WHITEFIBER HPC, INC., US
@@ -117631,7 +117659,7 @@
 397066	NYU-HSRN-01 - New York University, US
 397067	VFOREGONLLC - VFOregon LLC, US
 397068	CAROLINACONNECT-01 - CarolinaConnect Cooperative, US
-397069	PERSPECTA-01 - Peraton Labs Inc., US
+397069	PERSPECTA-01 - Peraton Services & Solutions Inc., US
 397070	CITY-OF-KAMLOOPS - City of Kamloops, CA
 397071	AWEB-LLC-ASN - AWEB LLC, US
 397072	INNET-CONNECTION - InNet Connections, PR
@@ -119413,6 +119441,7 @@
 398893	CITYOFTUCSON-WIRELESS - City of Tucson, US
 398894	PRSD - Pine-Richland School District, US
 398895	HBFF-ASN-01 - Hazelden Betty Ford Foundation, US
+398896	PRIVACY-01 - Magnusson Institute, US
 398897	HCNC-ASN - Henderson County, NC, US
 398898	DEVRY - DeVry Greenhouses, CA
 398899	ECLINICALWORKS-CORP - ECLINICALWORKS, LLC, US
@@ -122363,7 +122392,7 @@
 401981	ROSSHOSTING-LLC - RossHosting LLC, US
 401982	DEVELOP-SMART-AS - Develop Smart Inc., CA
 401983	BINGHAM-MEMORIAL-HOSPITAL - Bingham Memorial Hospital, US
-401984	TOMORIN - Tomorin Network, LLC, US
+401984	CUST-OPTUS-4CC - Tomorin Network, LLC, US
 401985	AS-FDML-1 - Family Dollar, US
 401986	COHERENTLY - Coherently Inc, US
 401987	SAMARITAN HEALTHCARE-ASN - Samaritan Healthcare, US
@@ -123733,4 +123762,18 @@
 403355	STUDENTNEST - studentnest foundation, US
 403356	ORTHO-ASN-01 - ORTHOINDY, US
 403357	CITY-OF-LA-PORTE - City of La Porte, US
-403358	REDBARON - redbaron, US
+403358	REDBARON - redbaron enterprises, US
+403359	TX-KNOX-01 - TA2T Investments Inc., US
+403360	ULTRABAND - UltraBand, CA
+403361	DOTMOOSE - DOTMOOSE, CA
+403362	KERNEL-TECHNOLOGIES - Kernel Technologies, Inc., US
+403363	POMELOHOST - PomeloHost, US
+403364	NOVA-CLOUD - Nova Cloud, CA
+403365	LARCHAI - ReliableInfra LLC, US
+403366	NTI-AEP-CM - Network Technologies International, Inc., US
+403367	LNB-PRIMARY - The Lyons National Bank, US
+403368	SHCC-VALASN-01 - Shield-California Health Care Center, Inc., US
+403369	NEURALFLEX-AS - NeuralFlex, Inc., US
+403370	LIBRE-SOLUTIONS - Libre Solutions LLC, US
+403371	FOLSON - DEVEX ATLAS LLC, US
+403372	ENTBOX-AI-NET - EntBox Ai Inc., US
